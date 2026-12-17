@@ -1,0 +1,16 @@
+metric,value,unit
+Original samples,65340,recordings
+Original columns,13,columns
+Cleaned samples,57928,recordings
+Cleaned columns,10,columns
+Missing values after cleaning,0,values
+Unknown accent,48051,recordings
+Sentence outliers excluded,6,recordings
+Sentence analysis samples,57922,recordings
+Average sentence length before filtering,49.735637,characters
+Average sentence length after filtering,36.581472,characters
+Audio shorter than 1 second,7,recordings
+Audio longer than 10 seconds,129,recordings
+Audio analysis samples after filtering,57792,recordings
+Average audio duration before filtering,4.140408,seconds
+Average audio duration after filtering,4.127088,seconds
